@@ -1,0 +1,635 @@
+*{
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header{
+    height: 40px;
+    width: 100%;
+    background-color: #6cbf3b;
+}
+
+.location{
+    padding-left: 8px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.lineoffers{
+    width: 45%;
+    padding-top: 5px;
+}
+
+.logo img{
+    width : 25vh;
+    height : 10vh;
+    
+}
+
+.logo:hover {
+    transform: rotateY(360deg) rotateZ(-15deg) ;
+    transition: transform 2s ease-in-out;
+    position: fixed;
+}
+
+
+
+.login{
+    position: absolute;
+    right: 15px;
+    margin-top: -42px;
+    padding: 10 10px;
+}
+
+.login a:hover {
+    background-color: darkgreen;
+    color: white;
+    border-radius: 5px;
+}
+
+.navbar {
+    background-color: lightslategray;
+    padding: 15px 0;
+    text-align: center;
+    height: 35px;
+}
+
+
+#Search{
+    width: 48vh;
+    height: 30px;
+    border-radius: 8px;
+}
+
+#searchbutton{
+    width: 5vh;
+    height: 37px;
+    border-radius: 8px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    margin: 0 20px;
+    padding: 10px 10px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background-color: darkgreen;
+    color: white;
+    border-radius: 5px;
+}
+
+.undernavbar img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+.productrow1 {
+    display: flex;
+    justify-content: center;
+    gap: 100px; 
+    margin-top: 20px;
+    row-gap: 15px;
+}
+
+.category {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #666;
+    border-radius: 20px;
+    color: white;
+    justify-content: center;
+    padding: 10px; 
+    transition: 0.3s ease-in-out; 
+}
+
+.category img {
+    height: 300px; 
+    width: 250px;
+    transition: 0.3s ease-in-out;
+}
+
+.category p {
+    margin-top: 15px; 
+    font-size: 28px; 
+    font-weight: bold; 
+    transition: 0.3s ease-in-out; 
+}
+
+.category:hover {
+    background-color: darkgreen;
+    transform: scale(1.02);
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.category:hover img,
+.category:hover p {
+    transform: scale(1.05);
+    border-radius: 20px; 
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Createacc{
+    background-color:coral;
+
+}
+
+.createacc{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#signup {
+    padding: 10px 20px; 
+    font-size: 18px; 
+    background-color: red; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.1s ease-in-out; 
+}
+
+#signup:hover {
+    background-color: darkblue;
+    color: beige;
+}
+
+
+.marquee-container {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    background-color: #f8f8f8;
+    padding: 20px 0;
+    position: relative;
+}
+
+.marquee {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    animation: scroll 15s linear infinite;
+}
+
+@keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+.marquee-container:hover .marquee {
+    animation-play-state: paused;
+}
+
+.product {
+    position: relative;
+    text-align: center;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+    background-color: greenyellow;
+}
+
+.product img {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.product a {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #28a745;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.product:hover a {
+    display: block;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #222;
+    font-weight: bold;
+    margin-bottom: 30px;
+    position: relative;
+    padding-left: 20px;
+    border-left: 5px solid green;
+}
+
+.highlight {
+    color: green;
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.services {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.service-row {
+    display: flex;
+    gap: 20px;
+}
+
+.service-box {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+    min-width: 350px;
+}
+
+.boxshadow:hover {
+    box-shadow: 10px 5px 5px rgb(38, 177, 4);
+    transition: 0.1s;
+}
+
+.service-box img {
+    width: 70px;
+    height: 70px;
+}
+
+.service-box h3 {
+    font-size: 20px;
+    color: #333;
+}
+
+.service-box p {
+    font-size: 14px;
+    color: #666;
+    margin-top: 5px;
+}
+
+.service-box a {
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+@media (max-width: 768px) {
+    .service-row {
+        flex-direction: column;
+        align-items: center;
+    }
+    .service-box {
+        width: 100%;
+    }
+}
+
+
+footer {
+    background-color: #fff;
+    padding: 40px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 0 50px;
+}
+
+.footer-section {
+    width: 22%;
+    justify-content: left;
+    padding-left: 4px;
+}
+
+.footer-section h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    border-left: 3px solid #6cbf3b;
+    padding-left: 10px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: #6cbf3b;
+    font-size: 14px;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.newsletter form {
+    display: flex;
+    align-items: center;
+}
+
+.newsletter input {
+    width: 70%;
+    padding: 4px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.newsletter button {
+    width: 30%;
+    padding: 6px;
+    border: none;
+    background-color: #6cbf3b;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 3px;
+    
+}
+
+.newsletter button:hover {
+    background-color: #5aa32d;
+}
+
+.social-icons i{
+    margin-top: 4px;
+    height: 25px;
+    width: 25px;
+}
+
+#twitter:hover{
+    color: #222;
+}
+
+#facebook:hover{
+    color: blue;
+}
+
+#youtube:hover{
+    color: red;
+}
+
+#instagram:hover{
+    color:#E1306C;
+}
+
+
+.footer-links {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+    color: #555;
+    border-top: 1px solid #ddd;
+}
+
+.footer-bottom {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    position: fixed;
+    bottom: 0%;
+    width:  100%;
+    left: 0%;
+}
+
+.footer-bottom strong {
+    color: #6cbf3b;
+}
+
+
+#upbutton{
+    position: fixed;
+    right: 25px;
+    bottom: 5px;
+    background-color: #6cbf3b;
+    color: black;
+    border: #333;
+    border-radius:8px;
+    width: 45px;
+    height: 45px;
+    margin: 1px;
+    transition: 0.1s ease-in-out;
+}
+
+#upbutton:hover{
+    background-color: darkgreen;
+    color: #fff;
+
+}
+
+
+/* ========================= */
+/* 📱 RESPONSIVE DESIGN AREA */
+/* ========================= */
+
+/* --------- Mobile Phones (max-width: 600px) --------- */
+@media (max-width: 600px) {
+
+    header {
+        height: auto;
+        text-align: center;
+    }
+
+    .location {
+        flex-direction: column;
+        text-align: center;
+        padding: 5px;
+    }
+
+    .logo img {
+        width: 18vh;
+        height: auto;
+        margin: 10px 0;
+    }
+
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    #Search {
+        width: 80%;
+        margin-bottom: 8px;
+    }
+
+    #searchbutton {
+        width: 40px;
+        height: 35px;
+    }
+
+    .navbar a {
+        display: block;
+        margin: 5px 0;
+        font-size: 16px;
+    }
+
+    .productrow1 {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .category img {
+        width: 80%;
+        height: auto;
+    }
+
+    .marquee-container {
+        padding: 10px 0;
+    }
+
+    .service-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-box {
+        width: 90%;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        position: relative;
+        padding: 20px 0;
+    }
+
+    #upbutton {
+        right: 10px;
+        bottom: 10px;
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* --------- Tablets (601px to 900px) --------- */
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .navbar a {
+        font-size: 16px;
+        margin: 0 10px;
+    }
+
+    #Search {
+        width: 40vh;
+    }
+
+    .productrow1 {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .category img {
+        width: 200px;
+        height: 250px;
+    }
+
+    .service-row {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .service-box {
+        flex: 1 1 45%;
+        max-width: 45%;
+    }
+
+    .footer-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .footer-section {
+        width: 45%;
+        margin-bottom: 20px;
+    }
+}
+
+/* --------- Large Screens (above 1200px) --------- */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1300px;
+    }
+
+    .navbar a {
+        font-size: 20px;
+    }
+
+    .product img {
+        width: 180px;
+    }
+}

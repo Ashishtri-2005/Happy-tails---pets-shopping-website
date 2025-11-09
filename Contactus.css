@@ -1,0 +1,93 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background: #f8f8f8;
+    padding: 20px;
+}
+
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: auto;
+    background-color: lightgray;
+    padding: 20px;
+}
+
+
+.contact-form {
+    flex: 1;
+    padding: 20px;
+}
+
+.contact-form h4 {
+    color: green;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 25px;
+    font-family: 'Times New Roman';
+}
+
+.contact-form h1 {
+    font-size: 20px;
+    margin: 10px 0;
+    font-family: 'Times New Roman';
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #f4f4f4;
+}
+
+form textarea {
+    height: 100px;
+}
+
+form button {
+    background: #77b43b;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #5f902a;
+}
+
+.contact-info {
+    flex: 1;
+    padding: 20px;
+    background: #f0f0f0;
+}
+
+.info-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.info-box .icon {
+    font-size: 20px;
+    color: green;
+    margin-right: 10px;
+}
+
+.maplocate img{
+    width: 70vh;
+    height: 45vh;
+}
